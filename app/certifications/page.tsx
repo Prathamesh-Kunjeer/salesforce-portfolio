@@ -1,7 +1,7 @@
 import { CertificationsSection } from "@/src/components/sections/CertificationsSection";
 import {
   getCertifications,
-  getCertificationsByCategory,
+  getContactLinks,
 } from "@/src/lib/portfolio";
 import { createMetadata, itemListJsonLd } from "@/src/lib/seo";
 
@@ -14,7 +14,7 @@ export const metadata = createMetadata({
 
 export default function CertificationsPage() {
   const certifications = getCertifications();
-  const groupedCertifications = getCertificationsByCategory();
+  const contact = getContactLinks();
 
   return (
     <>
@@ -30,8 +30,9 @@ export default function CertificationsPage() {
         type="application/ld+json"
       />
       <CertificationsSection
-        groupedCertifications={groupedCertifications}
+        certifications={certifications}
         headingLevel="h1"
+        trailheadUrl={contact.trailhead}
       />
     </>
   );

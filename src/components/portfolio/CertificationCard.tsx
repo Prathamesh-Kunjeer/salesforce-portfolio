@@ -35,8 +35,10 @@ const ringConfig: Record<
 
 export function CertificationCard({
   certification,
+  trailheadUrl = "https://www.salesforce.com/trailblazer/prathameshkunjeer",
 }: {
   certification: Certification;
+  trailheadUrl?: string;
 }) {
   const config = ringConfig[certification.category] ?? ringConfig.Administration;
 
@@ -63,19 +65,38 @@ export function CertificationCard({
         {certification.description}
       </p>
 
-      <div className="mt-auto border-t border-border pt-4">
-        <div className="flex items-center justify-between">
+      <div className="mt-auto border-t border-border/80 pt-4">
+        <div className="flex items-center justify-between gap-2">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
               Issuer
             </p>
-            <p className="mt-1 text-sm font-semibold text-foreground">
+            <p className="mt-0.5 text-xs font-semibold text-foreground">
               {certification.issuer}
             </p>
           </div>
-          <span className="rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 text-xs font-semibold text-accent">
-            Salesforce Credential
-          </span>
+          <a
+            href={trailheadUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group/link inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 text-xs font-semibold text-accent transition-all hover:border-accent hover:bg-accent hover:text-accent-foreground"
+            title={`Verify ${certification.name} on Trailblazer Profile`}
+          >
+            <span>Verify</span>
+            <svg
+              className="h-3 w-3 transition-transform duration-200 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+              />
+            </svg>
+          </a>
         </div>
       </div>
     </Card>

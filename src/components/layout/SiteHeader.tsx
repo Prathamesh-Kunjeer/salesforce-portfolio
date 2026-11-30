@@ -56,7 +56,7 @@ export function SiteHeader({ name }: { name: string }) {
         </nav>
         <div className="flex items-center gap-2">
           <div className="hidden md:block">
-            <ResumeDownloadButton className="min-h-10 px-4" variant="secondary" />
+            <ResumeDownloadButton className="min-h-9 px-3.5 text-xs" label="Resume" variant="secondary" />
           </div>
           <ThemeToggle />
           <MobileNavigation />

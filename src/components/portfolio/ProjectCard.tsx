@@ -1,3 +1,4 @@
+import { AnimatedCounter } from "@/src/components/ui/AnimatedCounter";
 import { Badge } from "@/src/components/ui/Badge";
 import { Card } from "@/src/components/ui/Card";
 import { ExternalLink } from "@/src/components/ui/ExternalLink";
@@ -72,7 +73,7 @@ export function ProjectCard({
                     className="kpi-callout flex items-start gap-2.5 rounded-md p-2.5"
                   >
                     <span className="shrink-0 rounded bg-accent/15 px-2 py-0.5 font-mono text-xs font-bold text-accent">
-                      {kpi.metric}
+                      <AnimatedCounter value={kpi.metric} />
                     </span>
                     <span className="text-xs font-medium leading-5 text-foreground">
                       {achievement}

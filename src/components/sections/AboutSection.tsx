@@ -5,7 +5,7 @@ import type { Profile } from "@/src/types/portfolio";
 
 export function AboutSection({ profile }: { profile: Profile }) {
   return (
-    <section className="px-4 py-20 sm:px-6 lg:px-8" id="about">
+    <section className="px-4 pt-10 pb-20 sm:px-6 sm:pt-14 sm:pb-20 lg:px-8" id="about">
       <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.8fr_1.2fr]">
         <SectionHeader
           description={profile.summary}

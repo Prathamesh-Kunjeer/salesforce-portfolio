@@ -7,6 +7,7 @@ import { LeadershipSection } from "@/src/components/sections/LeadershipSection";
 import { ProjectsSection } from "@/src/components/sections/ProjectsSection";
 import { SkillsSection } from "@/src/components/sections/SkillsSection";
 import { CertTicker } from "@/src/components/portfolio/CertTicker";
+import { ImpactMetrics } from "@/src/components/portfolio/ImpactMetrics";
 import { WaveDivider } from "@/src/components/ui/WaveDivider";
 import { getFeaturedProjects, getPortfolioData } from "@/src/lib/portfolio";
 import { createMetadata, personJsonLd } from "@/src/lib/seo";
@@ -16,8 +17,10 @@ export const metadata = createMetadata();
 export default function Home() {
   const portfolio = getPortfolioData();
   const featuredProjects = getFeaturedProjects();
-  const agentforceProject = portfolio.projects.find(
-    (project) => project.id === "ai-customer-service-agent",
+  const aiProjects = portfolio.projects.filter((project) =>
+    ["credits-and-refund-agent", "ai-customer-service-agent"].includes(
+      project.id,
+    ),
   );
 
   return (
@@ -34,17 +37,22 @@ export default function Home() {
         profile={portfolio.profile}
       />
       <CertTicker certifications={portfolio.certifications} />
+      <ImpactMetrics
+        certificationCount={portfolio.certifications.length}
+        yearsOfExperience={portfolio.profile.experience}
+      />
       <AboutSection profile={portfolio.profile} />
       <SkillsSection skills={portfolio.skills} />
       <ProjectsSection featured projects={featuredProjects} />
       <WaveDivider className="text-surface-muted/40" />
       <AgentforceSection
-        project={agentforceProject}
+        aiProjects={aiProjects}
         skills={portfolio.skills}
       />
       <CertificationsSection
         certifications={portfolio.certifications}
         featured
+        trailheadUrl={portfolio.contact.trailhead}
       />
       <LeadershipSection leadership={portfolio.leadership} />
       <WaveDivider className="text-surface-muted/30" flip />

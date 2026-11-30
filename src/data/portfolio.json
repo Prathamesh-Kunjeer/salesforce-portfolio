@@ -143,6 +143,12 @@
       "issuer": "Salesforce",
       "category": "Consultant",
       "description": "Validates your ability to design, configure, and implement field service solutions using Salesforce Field Service."
+    },
+    {
+      "name": "Salesforce Certified Agentforce Sales Consultant",
+      "issuer": "Salesforce",
+      "category": "Consultant",
+      "description": "Design, implement, and deploy scalable Sales Cloud solutions aligned with business requirements while optimizing Agentforce Sales AI capabilities including automated lead nurturing, meeting scheduling, and sales coaching to minimize administrative effort and accelerate deal closures."
     }
   ],
   "projects": [

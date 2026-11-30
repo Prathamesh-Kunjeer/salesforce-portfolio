@@ -12,8 +12,14 @@ export function getPortfolioData(): PortfolioData {
   return portfolioData;
 }
 
-export function getFeaturedProjects(limit = 3): Project[] {
-  return portfolioData.projects.slice(0, limit);
+export function getFeaturedProjects(): Project[] {
+  const professional = portfolioData.projects
+    .filter((p) => !p.category || p.category === "professional")
+    .slice(0, 3);
+  const personal = portfolioData.projects.filter(
+    (p) => p.category === "personal",
+  );
+  return [...professional, ...personal];
 }
 
 export function getProjects(): Project[] {

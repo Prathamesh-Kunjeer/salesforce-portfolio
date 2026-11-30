@@ -34,7 +34,7 @@ export function CertTicker({
   return (
     <div
       aria-hidden="true"
-      className="relative w-full overflow-hidden border-y border-accent/20 bg-accent/5 py-3 backdrop-blur"
+      className="relative w-full overflow-hidden border-y border-accent/20 bg-accent/5 py-3.5 backdrop-blur"
     >
       {/* Fade masks left + right */}
       <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-20 bg-gradient-to-r from-background to-transparent" />
