@@ -1,5 +1,4 @@
 import { AgentforceStudioShowcase } from "@/src/components/portfolio/AgentforceStudioShowcase";
-import { ProjectCard } from "@/src/components/portfolio/ProjectCard";
 import { SectionHeader } from "@/src/components/ui/SectionHeader";
 import { TagList } from "@/src/components/ui/TagList";
 import type { Project, Skills } from "@/src/types/portfolio";
@@ -83,30 +82,6 @@ export function AgentforceSection({
 
         {/* Interactive Solution Studio Showcase */}
         <AgentforceStudioShowcase />
-
-        {/* Bottom: Featured AI Projects Grid */}
-        {displayedProjects.length > 0 ? (
-          <div className="mt-14">
-            <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-              <div>
-                <p className="text-xs font-bold uppercase tracking-wider text-accent">
-                  AI Solution Implementations
-                </p>
-                <h3 className="mt-1 text-xl font-semibold text-foreground">
-                  Featured Open-Source & Enterprise AI Projects
-                </h3>
-              </div>
-              <span className="rounded-full border border-accent/25 bg-accent/10 px-3 py-1 text-xs font-semibold text-accent">
-                {displayedProjects.length} AI Solutions Available
-              </span>
-            </div>
-            <div className="grid gap-6 lg:grid-cols-2">
-              {displayedProjects.map((p) => (
-                <ProjectCard key={p.id} project={p} detailed />
-              ))}
-            </div>
-          </div>
-        ) : null}
       </div>
     </section>
   );

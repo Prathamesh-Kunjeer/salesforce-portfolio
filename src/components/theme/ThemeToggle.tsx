@@ -1,7 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { useTheme } from "@/src/hooks/useTheme";
+
+const emptySubscribe = () => () => {};
 
 function SunIcon({ className }: { className?: string }) {
   return (
@@ -53,12 +55,11 @@ function MoonIcon({ className }: { className?: string }) {
 
 export function ThemeToggle() {
   const { theme, toggleTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  // Only render theme-aware content after hydration to avoid SSR mismatch
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+  const mounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false,
+  );
 
   const isDark = mounted && theme === "dark";
 

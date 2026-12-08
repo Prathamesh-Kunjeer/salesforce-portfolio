@@ -525,7 +525,7 @@ export function AgentforceStudioShowcase() {
                 Inbound Prompt / User Request:
               </p>
               <p className="mt-1 font-mono text-xs text-foreground bg-surface/80 p-2.5 rounded-lg border border-border/70">
-                "{scenario.liveSimulation.inputQuery}"
+                &ldquo;{scenario.liveSimulation.inputQuery}&rdquo;
               </p>
             </div>
 

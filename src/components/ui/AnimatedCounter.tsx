@@ -33,8 +33,10 @@ export function AnimatedCounter({
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     if (prefersReducedMotion) {
-      setDisplayValue(String(value));
-      return;
+      const frameId = requestAnimationFrame(() => {
+        setDisplayValue(String(value));
+      });
+      return () => cancelAnimationFrame(frameId);
     }
 
     const observer = new IntersectionObserver(

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef } from "react";
+import { useState } from "react";
 import { ProjectCard } from "@/src/components/portfolio/ProjectCard";
 import { Button } from "@/src/components/ui/Button";
 import { SectionHeader } from "@/src/components/ui/SectionHeader";
@@ -26,7 +26,6 @@ function ProjectGroup({
   accentColor: "blue" | "violet";
 }) {
   const [open, setOpen] = useState(defaultOpen);
-  const bodyRef = useRef<HTMLDivElement>(null);
 
   const blue =
     "border-accent/30 bg-accent/5 hover:border-accent/50 hover:bg-accent/10";
@@ -99,17 +98,16 @@ function ProjectGroup({
 
       {/* ── Collapsible body ── */}
       <div
-        ref={bodyRef}
-        className="overflow-hidden transition-all duration-500 ease-in-out"
-        style={{
-          maxHeight: open ? (bodyRef.current?.scrollHeight ?? 9999) + "px" : "0px",
-          opacity: open ? 1 : 0,
-        }}
+        className={`grid transition-all duration-300 ease-out ${
+          open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+        }`}
       >
-        <div className="grid gap-6 p-6 lg:grid-cols-2 border-t border-border/60">
-          {projects.map((project) => (
-            <ProjectCard detailed={detailed} key={project.id} project={project} />
-          ))}
+        <div className="overflow-hidden">
+          <div className="grid gap-6 p-6 lg:grid-cols-2 border-t border-border/60">
+            {projects.map((project) => (
+              <ProjectCard detailed={detailed} key={project.id} project={project} />
+            ))}
+          </div>
         </div>
       </div>
     </div>

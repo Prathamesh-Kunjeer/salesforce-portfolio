@@ -4,7 +4,7 @@
     "currentRole": "Salesforce Agentforce Developer",
     "location": "Pune, Maharashtra, India",
     "experience": "4+ Years",
-    "summary": "Salesforce Developer with 4+ years of experience designing scalable CRM, Service Cloud, and telecom order management solutions. Skilled in Apex, Lightning Web Components (LWC), OmniStudio, Flow Automation, Agentforce, and API integrations. Experienced in delivering enterprise solutions across Telecom, Insurance, and Financial Services domains. Passionate about building efficient, user-centric applications that solve complex business problems through automation, AI, and modern Salesforce technologies.",
+    "summary": "Salesforce Consultant and Developer with 4+ years of experience across Service Cloud, Sales Cloud, OmniStudio, and Agentforce in telecom, insurance, and financial services domains. Proven track record delivering production AI agents, order management (OM+) workflows, and insurance claims automation using Apex, Lightning Web Components (LWC), Flows, and role-based security architectures.",
     "coreStrengths": [
       "Salesforce Development",
       "Service Cloud Solutions",
@@ -191,24 +191,18 @@
       "role": "Salesforce Developer",
       "client": "Telstra",
       "domain": "Telecommunications",
-      "overview": "Worked on Telstra's Order Manager Plus platform supporting telecom order orchestration across Mobile, Fixed, and Energy services. The platform manages the complete customer order lifecycle from qualification through provisioning.",
+      "overview": "Delivered order management (OM+) solutions across Mobile, Broadband, Fixed Line, and Energy services in Salesforce Service Cloud. Configured automated case routing, queue assignment, escalation rules, SLA tracking, and embedded OmniStudio FlexCards to expose and resolve delayed order bottlenecks across the complete customer order lifecycle.",
       "responsibilities": [
-        "Developed OmniStudio FlexCards for telecom order lifecycle management.",
-        "Built reusable Salesforce solutions for order visibility.",
-        "Designed a bulkified Apex trigger framework for high-volume telecom order lifecycle transactions.",
-        "Built Agentforce conversational topics.",
-        "Implemented OmniStudio Integration Procedures.",
-        "Developed Flow-based eligibility validations and orchestration for order hold and resume processes.",
-        "Participated in Agile ceremonies and sprint planning.",
-        "Collaborated with business analysts and solution architects."
+        "Delivered order management (OM+) solutions across Mobile, Broadband, Fixed Line, and Energy services in Salesforce Service Cloud.",
+        "Configured automated case routing, queue assignment, escalation rules, and SLA tracking to expose and resolve delayed order bottlenecks.",
+        "Built Flows to prioritize cases based on order fallout severity and trigger automated customer notifications.",
+        "Developed OmniStudio FlexCards embedded on case record pages to display real-time order stages and provisioning status for support agents."
       ],
       "achievements": [
-        "Improved telecom order visibility.",
-        "Reduced service processing delays.",
-        "Improved operational efficiency.",
-        "Reduced L1 service tickets by 25% through AI-powered self-service.",
-        "Ensured only qualified orders reached provisioning systems.",
-        "Supported large-scale enterprise order processing."
+        "Reduced L1 order-status service tickets by 25% through real-time OmniStudio FlexCards and AI self-service.",
+        "Unified order orchestration across 4+ service lines (Mobile, Broadband, Fixed Line, and Energy).",
+        "Eliminated delayed order bottlenecks with 100% automated SLA tracking, queue routing, and fallout notifications.",
+        "Ensured only qualified, validated orders reached downstream provisioning systems."
       ],
       "technologies": [
         "Salesforce",
@@ -226,34 +220,26 @@
     {
       "id": "unum-os",
       "name": "Unum OS",
-      "role": "Salesforce Administrator / Developer",
+      "role": "Salesforce Administrator",
       "client": "Unum OS",
       "domain": "Insurance",
-      "overview": "Worked on Unum's insurance operations platform supporting policy management and claims processing, with focus on automation, compliance, data quality, and secure access management.",
+      "overview": "Modernized end-to-end insurance claims workflows in Service Cloud supporting policy management and claims processing, with a focus on Flow automation, multi-level regulatory approvals, granular access security, and large-scale legacy data migration.",
       "responsibilities": [
-        "Developed Batch Apex processes for large-scale insurance policy data processing.",
-        "Implemented Service Cloud automation for claims workflows.",
-        "Built claims workflow automations.",
-        "Developed multi-level approval process solutions.",
-        "Performed large-scale data migration activities.",
-        "Configured role hierarchies.",
-        "Managed permission sets and sharing models.",
-        "Improved data governance and integrity."
+        "Automated end-to-end insurance claims workflows in Service Cloud using Flows and validation rules to enforce data integrity.",
+        "Implemented multi-level approval processes driven by claim amount, policy category, and regulatory compliance rules alongside SLA tracking and escalation queues.",
+        "Configured role hierarchies, profiles, permission sets, and sharing rules to enforce granular, region- and role-based access control.",
+        "Migrated 50,000+ legacy policy records into Service Cloud using Data Loader with pre-migration cleansing and validation controls."
       ],
       "achievements": [
-        "Migrated 50,000+ legacy policy records using Data Loader.",
-        "Improved data quality, reliability, and historical availability.",
-        "Reduced claims processing turnaround time.",
-        "Strengthened compliance controls.",
-        "Enforced secure region-based and role-based data access.",
-        "Improved operational efficiency."
+        "Migrated 50,000+ legacy policy records into Service Cloud using Data Loader with pre-migration cleansing.",
+        "Enforced 100% compliance across multi-level approval routing driven by claim amount and policy category.",
+        "Strengthened data governance through granular region-based and role-based access controls."
       ],
       "technologies": [
         "Salesforce",
         "Service Cloud",
-        "Apex",
-        "Batch Apex",
         "Flows",
+        "Validation Rules",
         "Approval Processes",
         "Data Loader",
         "Security Model"

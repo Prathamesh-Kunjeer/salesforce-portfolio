@@ -1,6 +1,5 @@
 import { ProfileSummary } from "@/src/components/portfolio/ProfileSummary";
 import { ResumeDownloadButton } from "@/src/components/portfolio/ResumeDownloadButton";
-import { AnimatedCounter } from "@/src/components/ui/AnimatedCounter";
 import { Button } from "@/src/components/ui/Button";
 import type { Contact, Profile } from "@/src/types/portfolio";
 
@@ -13,50 +12,6 @@ export function HeroSection({
   contact: Contact;
   certificationCount: number;
 }) {
-  const domains = profile.domains
-    .filter((domain) =>
-      ["Telecommunications", "Insurance", "Financial Services"].includes(
-        domain,
-      ),
-    )
-    .join(" • ");
-
-  const specializedExpertise =
-    profile.coreStrengths.find((strength) => strength.includes("LLMs")) ??
-    "Agentforce & OmniStudio";
-
-  const kpis = [
-    {
-      label: "Experience",
-      value: profile.experience,
-      featured: false,
-    },
-    {
-      label: "Salesforce Certifications",
-      value: `${certificationCount} Certifications`,
-      featured: true,
-    },
-    {
-      label: "Domain Experience",
-      value: domains,
-      featured: false,
-    },
-    {
-      label: "Specialized Expertise",
-      value: specializedExpertise,
-      featured: true,
-    },
-  ];
-
-  const credibility = [
-    `${certificationCount} Salesforce Certifications`,
-    "Agentforce Specialist",
-    "OmniStudio Consultant",
-    "Telecom Domain",
-    "Insurance Domain",
-    "Financial Services Domain",
-  ];
-
   return (
     <section className="relative overflow-hidden border-b border-border bg-hero">
       {/* Floating Aurora Mesh Orbs */}
@@ -97,7 +52,7 @@ export function HeroSection({
         </svg>
       </div>
 
-      <div className="relative mx-auto grid w-full max-w-7xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-[1.2fr_0.8fr] lg:px-8 lg:py-20">
+      <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-[1.2fr_0.8fr] lg:px-8 lg:py-20">
         <div className="max-w-4xl">
           {/* Role Status Pill */}
           <div className="animate-hero-pill mb-5 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-4 py-1.5 text-sm font-semibold text-accent shadow-sm shadow-accent/10">
@@ -106,57 +61,31 @@ export function HeroSection({
           </div>
 
           {/* Name Headline with Gradient Text */}
-          <h1 className="animate-hero-heading max-w-3xl text-4xl font-extrabold tracking-tight text-foreground sm:text-6xl">
+          <h1 className="animate-hero-heading max-w-3xl text-balance text-4xl font-extrabold tracking-tight text-foreground sm:text-6xl">
             <span className="bg-gradient-to-r from-foreground via-foreground to-accent bg-clip-text text-transparent">
               {profile.name}
             </span>
           </h1>
 
           {/* High-Impact Value Hook */}
-          <h2 className="mt-3.5 text-xl font-semibold text-foreground/90 sm:text-2xl leading-snug">
-            Architecting Scalable Salesforce CRM & Autonomous Agentforce AI Solutions.
+          <h2 className="mt-3.5 text-balance text-xl font-semibold leading-snug text-foreground/90 sm:text-2xl">
+            Architecting Scalable Salesforce CRM &amp; Autonomous Agentforce AI Solutions.
           </h2>
 
           {/* Scannable Elevator Pitch */}
           <p className="animate-hero-summary mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Salesforce Developer with 4+ years designing high-throughput Service Cloud, OmniStudio, and Agentforce architectures across Telecommunications, Insurance, and Financial Services.
+            Salesforce Consultant &amp; Developer with 4+ years designing high-throughput Service Cloud, OmniStudio, and Agentforce architectures across Telecommunications, Insurance, and Financial Services.
           </p>
 
-          {/* Quick Capability Tags */}
-          <div className="mt-4 flex flex-wrap gap-2">
-            <span className="rounded-md border border-accent/25 bg-accent/5 px-2.5 py-1 text-xs font-semibold text-accent">
-              ⚡ Apex & LWC Architecture
-            </span>
-            <span className="rounded-md border border-violet-500/25 bg-violet-500/5 px-2.5 py-1 text-xs font-semibold text-violet-600 dark:text-violet-400">
-              🤖 SOMA Agentforce AI
-            </span>
-            <span className="rounded-md border border-teal-500/25 bg-teal-500/5 px-2.5 py-1 text-xs font-semibold text-teal-600 dark:text-teal-400">
-              🔷 OmniStudio Consulting
-            </span>
-            <span className="rounded-md border border-border/80 bg-surface px-2.5 py-1 text-xs font-semibold text-muted-foreground">
-              🔗 REST & Enterprise Integrations
-            </span>
-          </div>
-
-          {/* KPI Cards Grid */}
-          <div className="animate-hero-kpis mt-7 grid gap-3 sm:grid-cols-2">
-            {kpis.map((kpi) => (
-              <div
-                className={
-                  kpi.featured
-                    ? "animate-kpi-card rounded-xl border border-accent/35 bg-accent/10 p-4 shadow-xl shadow-accent/10 ring-1 ring-accent/10"
-                    : "animate-kpi-card rounded-xl border border-border/80 bg-surface/90 p-4 shadow-lg shadow-black/[0.04] ring-1 ring-white/40 dark:shadow-black/20 dark:ring-white/5"
-                }
-                key={kpi.label}
-              >
-                <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-muted-foreground">
-                  {kpi.label}
-                </p>
-                <p className="mt-1.5 text-lg font-bold leading-snug text-foreground">
-                  <AnimatedCounter value={kpi.value} />
-                </p>
-              </div>
-            ))}
+          {/* Unboxed Core Specialties Strip */}
+          <div className="mt-5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold uppercase tracking-[0.1em] text-accent">
+            <span>Apex &amp; LWC Architecture</span>
+            <span aria-hidden="true" className="text-muted-foreground/50">·</span>
+            <span>SOMA Agentforce AI</span>
+            <span aria-hidden="true" className="text-muted-foreground/50">·</span>
+            <span>OmniStudio Consulting</span>
+            <span aria-hidden="true" className="text-muted-foreground/50">·</span>
+            <span>REST &amp; Enterprise Integrations</span>
           </div>
 
           {/* Call-to-Action Hierarchy */}
@@ -191,27 +120,12 @@ export function HeroSection({
         </div>
 
         {/* Floating Depth Portrait Column */}
-        <div className="animate-hero-side flex flex-col items-center justify-center lg:pt-2">
+        <div className="animate-hero-side flex flex-col items-center justify-center">
           <ProfileSummary
             certificationCount={certificationCount}
             profile={profile}
             contact={contact}
           />
-        </div>
-      </div>
-
-      {/* Credibility Strip */}
-      <div className="animate-hero-credibility relative border-t border-border/70 bg-surface/65 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl flex-wrap gap-3 px-4 py-4 sm:px-6 lg:px-8">
-          {credibility.map((item) => (
-            <span
-              className="inline-flex items-center gap-2 rounded-full border border-border bg-background/75 px-3 py-1.5 text-xs font-semibold text-muted-foreground shadow-sm"
-              key={item}
-            >
-              <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-              {item}
-            </span>
-          ))}
         </div>
       </div>
     </section>

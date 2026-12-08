@@ -94,13 +94,13 @@ export function ImpactMetrics({
                 <span className="text-xl" role="img" aria-label={item.label}>
                   {item.icon}
                 </span>
-                <span className="rounded-full border border-border/80 bg-background/80 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-muted-foreground">
                   {item.badge}
                 </span>
               </div>
 
               <div className="mt-3">
-                <p className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
+                <p className="text-2xl font-bold tracking-tight tabular-nums text-foreground sm:text-3xl">
                   <AnimatedCounter value={item.value} duration={1500} />
                 </p>
                 <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-foreground/90">

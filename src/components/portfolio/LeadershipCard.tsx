@@ -1,4 +1,3 @@
-import { Badge } from "@/src/components/ui/Badge";
 import { Card } from "@/src/components/ui/Card";
 import { TagList } from "@/src/components/ui/TagList";
 import type { LeadershipItem } from "@/src/types/portfolio";
@@ -7,8 +6,12 @@ export function LeadershipCard({ item }: { item: LeadershipItem }) {
   return (
     <Card className="flex h-full flex-col gap-4 hover:-translate-y-1 hover:border-accent/30 hover:shadow-lg hover:shadow-accent/8">
       <div>
-        {item.organization ? <Badge>{item.organization}</Badge> : null}
-        <h3 className="mt-3 text-xl font-semibold text-foreground">
+        {item.organization ? (
+          <p className="mb-1.5 text-xs font-bold uppercase tracking-[0.14em] text-accent">
+            {item.organization}
+          </p>
+        ) : null}
+        <h3 className="text-xl font-semibold text-foreground">
           {item.title}
         </h3>
       </div>
