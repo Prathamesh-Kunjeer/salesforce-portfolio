@@ -1,6 +1,9 @@
 import { Button } from "@/src/components/ui/Button";
 import { cn } from "@/src/lib/utils";
 
+export const RESUME_FILE_NAME = "Prathamesh_Kunjeer__Resume.pdf";
+export const RESUME_HREF = `/${RESUME_FILE_NAME}`;
+
 export function ResumeDownloadButton({
   className,
   variant = "primary",
@@ -13,8 +16,8 @@ export function ResumeDownloadButton({
   return (
     <Button
       className={cn("gap-2", className)}
-      download="Praathamesh_Kunjjeerr_Resume.pdf"
-      href="/resume.pdf"
+      download={RESUME_FILE_NAME}
+      href={RESUME_HREF}
       variant={variant}
     >
       <svg
